@@ -5,19 +5,19 @@ class Oodi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/oodi-dev/oodi/releases/download/v0.0.257/oodi-aarch64-apple-darwin"
-      sha256 "6a65d2aefdf352c9bf4e950e048801b6d743db1641d07fc98cfb433cde8aede6"
+      url "https://github.com/oodi-dev/oodi/releases/download/v0.0.258/oodi-aarch64-apple-darwin"
+      sha256 "0397730e23847c506fabb630b82b2f2e8843ed947457235ee48f8a26f49ad4cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/oodi-dev/oodi/releases/download/v0.0.257/oodi-aarch64-unknown-linux-gnu"
-      sha256 "cbbc41fa6c797a2b85b9e39c3355e8ea1b717f2ac12e98c5a3572a2f18228555"
+      url "https://github.com/oodi-dev/oodi/releases/download/v0.0.258/oodi-aarch64-unknown-linux-gnu"
+      sha256 "8b74f00086f7c5c862363a7cc727bf9423fccf7617fbbe7a7f7c9ee0633202d7"
     end
     on_intel do
-      url "https://github.com/oodi-dev/oodi/releases/download/v0.0.257/oodi-x86_64-unknown-linux-gnu"
-      sha256 "6f74d57d0d0af800dc4b08ae8c55c3f577c3b32dad8ed65a6b282a5efdfec173"
+      url "https://github.com/oodi-dev/oodi/releases/download/v0.0.258/oodi-x86_64-unknown-linux-gnu"
+      sha256 "7319d1b8db80a26daa6765ea91ff732c221a3ecfec91a1d8caceb461167c598f"
     end
   end
 
