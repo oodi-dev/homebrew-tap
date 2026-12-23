@@ -1,6 +1,6 @@
 cask "oodi" do
-  version "0.0.261"
-  sha256 "cee1092b85ede706a5b4541db35c13b58696f11c3085934623229790f5541af6"
+  version "0.0.262"
+  sha256 "c54e88c83a2403f8e228e8bf0ed5e5468fd46f421ee8c3696187fa524db14c44"
 
   url "https://github.com/oodi-dev/oodi/releases/download/v#{version}/oodi-desktop-aarch64-apple-darwin.zip"
   name "oodi"
